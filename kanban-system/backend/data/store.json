@@ -1,1 +1,25 @@
-{"projects": []}
+{
+  "projects": [
+    {
+      "id": "48daa569-f8ac-463d-bd77-6bc64e691bd8",
+      "name": "MVP Kanban",
+      "description": "First project",
+      "createdAt": "2026-02-14T14:16:33.714Z",
+      "updatedAt": "2026-02-14T14:16:33.714Z",
+      "requirements": [
+        {
+          "id": "8a735341-5172-459f-8375-c48ad551d111",
+          "projectId": "48daa569-f8ac-463d-bd77-6bc64e691bd8",
+          "title": "User login",
+          "description": "Basic auth",
+          "acceptanceCriteria": "",
+          "priority": "high",
+          "state": "In Progress",
+          "assignee": null,
+          "createdAt": "2026-02-14T14:16:36.730Z",
+          "updatedAt": "2026-02-14T14:16:40.707Z"
+        }
+      ]
+    }
+  ]
+}
