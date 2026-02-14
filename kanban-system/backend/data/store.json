@@ -20,6 +20,14 @@
           "updatedAt": "2026-02-14T14:16:40.707Z"
         }
       ]
+    },
+    {
+      "id": "46bdc188-1c36-4d13-bf76-f20341df50af",
+      "name": "",
+      "description": "",
+      "createdAt": "2026-02-14T14:30:43.735Z",
+      "updatedAt": "2026-02-14T14:30:43.735Z",
+      "requirements": []
     }
   ]
 }
