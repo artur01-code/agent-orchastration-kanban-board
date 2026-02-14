@@ -1,0 +1,13 @@
+{
+  "workflow": {
+    "states": ["Backlog", "Ready", "In Progress", "Review", "Done"],
+    "transitions": {
+      "Backlog": ["Ready"],
+      "Ready": ["In Progress", "Backlog"],
+      "In Progress": ["Review", "Ready"],
+      "Review": ["Done", "In Progress"],
+      "Done": []
+    }
+  },
+  "projects": []
+}
